@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20.0" prefWidth="400.0" prefHeight="300.0" 
+      xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="controller.FXMLDocumentController">
+    
+    <children>
+        <Label text="File Download Simulator" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+        
+        <ProgressBar fx:id="bar1" prefWidth="300.0" progress="0.0" />
+        <ProgressBar fx:id="bar2" prefWidth="300.0" progress="0.0" />
+        <ProgressBar fx:id="bar3" prefWidth="300.0" progress="0.0" />
+        
+        <Button text="Start Downloads" onAction="#startDownload" />
+    </children>
+</VBox>
